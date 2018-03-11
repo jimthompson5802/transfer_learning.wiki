@@ -4,3 +4,6 @@
 |-|------------|--------------|-----------|
 |Initial Training| 36 sec |  165 sec |  32 sec  |
 |Fine Tuning Training| 42 sec  | 169 sec  | 37 sec  |
+
+**Screen shot of nvidia-smi output**
+![](https://github.com/jimthompson5802/transfer_learning/blob/master/cats_dogs/figures/nvidia-smi-screenshot.png)
